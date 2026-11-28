@@ -1,4 +1,5 @@
 ---
+import { Analytics } from '@vercel/analytics/astro';
 interface Props {
   title?: string;
   description?: string;
@@ -244,5 +245,6 @@ const canonicalURL = new URL(Astro.url.pathname, 'https://michalkus.pl');
   const nav = document.getElementById('nav');
   window.addEventListener('scroll', () => nav.classList.toggle('elevated', scrollY > 10), {passive:true});
 </script>
+  <Analytics />
 </body>
 </html>
