@@ -179,6 +179,7 @@ const canonicalURL = new URL(Astro.url.pathname, 'https://michalkus.pl');
       <li><a href="/#approach"     class="nav-link" data-i18n="nav.approach">Jak pracuję</a></li>
       <li><a href="/#about"        class="nav-link" data-i18n="nav.about">O mnie</a></li>
       <li><a href="/#testimonials" class="nav-link" data-i18n="nav.testimonials">Rekomendacje</a></li>
+      <li><a href="/blog"          class="nav-link" data-i18n="nav.blog">Blog</a></li>
       <li><a href="/#contact"      class="nav-link nav-cta" data-i18n="nav.cta">Porozmawiajmy</a></li>
     </ul>
     <div class="lang-switcher">
@@ -219,12 +220,12 @@ const canonicalURL = new URL(Astro.url.pathname, 'https://michalkus.pl');
   const T = {
     pl: {
       'nav.services': 'Usługi', 'nav.approach': 'Jak pracuję', 'nav.about': 'O mnie',
-      'nav.testimonials': 'Rekomendacje', 'nav.cta': 'Porozmawiajmy',
+      'nav.testimonials': 'Rekomendacje', 'nav.blog': 'Blog', 'nav.cta': 'Porozmawiajmy',
       'ftr.services': 'Usługi', 'ftr.approach': 'Jak pracuję', 'ftr.about': 'O mnie', 'ftr.blog': 'Blog',
     },
     en: {
       'nav.services': 'Services', 'nav.approach': 'How I work', 'nav.about': 'About',
-      'nav.testimonials': 'Testimonials', 'nav.cta': "Let's talk",
+      'nav.testimonials': 'Testimonials', 'nav.blog': 'Blog', 'nav.cta': "Let's talk",
       'ftr.services': 'Services', 'ftr.approach': 'How I work', 'ftr.about': 'About', 'ftr.blog': 'Blog',
     }
   };
