@@ -395,8 +395,10 @@
       height:40px; padding:0 24px; border-radius:var(--shape-full);
       background:var(--primary); color:var(--on-primary);
       font-family:"Roboto",sans-serif; font-size:.875rem; font-weight:500;
-      border:none; cursor:default; box-shadow:var(--elev-1); opacity:.7;
+      border:none; cursor:pointer; box-shadow:var(--elev-1);
+      transition:box-shadow .18s, opacity .15s;
     }
+    .article-btn:hover { box-shadow:var(--elev-2); opacity:.9; }
 
     /* ── TESTIMONIAL ── */
     .testimonials { background:var(--surface-container); }
@@ -741,7 +743,7 @@
         <span class="article-label" data-i18n="art.label">Wkrótce</span>
         <h3 data-i18n="art.title">Jak odróżnić problem procesowy od produktowego?</h3>
         <p data-i18n="art.desc">Dlaczego organizacje zbyt szybko sięgają po rozwiązania, i jak podjąć właściwą decyzję między zmianą procesu, budową produktu a wdrożeniem AI.</p>
-        <div class="article-btn" data-i18n="art.cta">Wkrótce →</div>
+        <a href="/blog/problem-procesowy-vs-produktowy" class="article-btn" data-i18n="art.cta">Czytaj artykuł →</a>
       </div>
       <div class="article-card-visual">
         <div class="article-topics">
@@ -922,10 +924,10 @@
       'abt.cta':         'Pracujmy razem',
       'art.chip':  'Artykuł',
       'art.h2':    'Perspektywa na product management',
-      'art.label': 'Wkrótce',
+      'art.label': 'Blog',
       'art.title': 'Jak odróżnić problem procesowy od produktowego?',
       'art.desc':  'Dlaczego organizacje zbyt szybko sięgają po rozwiązania, i jak podjąć właściwą decyzję między zmianą procesu, budową produktu a wdrożeniem AI.',
-      'art.cta':   'Wkrótce →',
+      'art.cta':   'Czytaj artykuł →',
       'art.t1':    'Dlaczego organizacje za szybko sięgają po rozwiązania',
       'art.t2':    'Automatyzacja wzmacnia zły proces, nie naprawia go',
       'art.t3':    'Adopcja ≠ wdrożenie techniczne',
@@ -1021,10 +1023,10 @@
       'abt.cta':         "Let's work together",
       'art.chip':  'Featured Article',
       'art.h2':    'A perspective on product management',
-      'art.label': 'Coming soon',
+      'art.label': 'Blog',
       'art.title': 'How to Tell Whether You Have a Process Problem or a Product Problem',
       'art.desc':  'Why organizations jump to solutions too quickly, and how to make the right decision between process redesign, product development or AI.',
-      'art.cta':   'Coming soon →',
+      'art.cta':   'Read article →',
       'art.t1':    'Why organizations jump to solutions too quickly',
       'art.t2':    'Automation amplifies bad processes, it does not fix them',
       'art.t3':    'Adoption ≠ technical implementation',
