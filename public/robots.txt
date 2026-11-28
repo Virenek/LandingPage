@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.michalkus.pl/sitemap.xml
+
+Sitemap: https://michalkus.pl/sitemap-index.xml
+Sitemap: https://michalkus.pl/sitemap.xml
